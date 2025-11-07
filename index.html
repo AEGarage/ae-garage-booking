@@ -1,0 +1,85 @@
+
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rezerwacje – AE GARAGE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="logo.jpg" alt="AE GARAGE logo" />
+      <div class="meta">
+        <h1 id="biz-name">AE GARAGE</h1>
+        <p id="biz-addr"></p>
+        <p><span id="biz-phone"></span> • <a href="mailto:aegarage.waw@gmail.com" id="biz-email">aegarage.waw@gmail.com</a></p>
+        <span class="badge">Rezerwacje online</span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Wybierz usługę i termin</h2>
+        <div class="row">
+          <div>
+            <label>Usługa</label>
+            <div id="service-accordion" class="accordion"></div>
+            <p class="small">Wybrana usługa: <span id="selected-service" class="brand">nie wybrano</span></p>
+          </div>
+          <div>
+            <label>Data</label>
+            <input type="date" id="date" />
+          </div>
+        </div>
+        <div class="kicker">Dostępne godziny</div>
+        <div id="slots"></div>
+      </div>
+
+      <div class="card">
+        <h2>Dane klienta</h2>
+        <form id="form">
+          <div class="row">
+            <div>
+              <label>Imię i nazwisko</label>
+              <input id="name" placeholder="Jan Kowalski" required />
+            </div>
+            <div>
+              <label>Telefon</label>
+              <input id="phone" placeholder="+48" required />
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label>E-mail (opcjonalnie)</label>
+              <input id="email" placeholder="jan@przyklad.pl" />
+            </div>
+            <div>
+              <label>Tablica rejestracyjna</label>
+              <input id="plate" placeholder="WWA 12345" required />
+            </div>
+          </div>
+          <div>
+            <label>Uwagi (opcjonalnie)</label>
+            <textarea id="notes" rows="3" placeholder="np. opony w przechowalni"></textarea>
+          </div>
+          <p class="small">Wybrany termin: <span class="brand" id="chosen-time">brak</span></p>
+          <label style="display:flex; gap:8px; align-items:flex-start;">
+            <input id="policy" type="checkbox" style="width:auto; margin-top:3px" />
+            <span class="small">Akceptuję zasady rezerwacji (bezpłatne odwołanie do 24h przed wizytą; po tym czasie zaliczka przepada).</span>
+          </label>
+          <button type="submit">Zarezerwuj termin</button>
+          <div id="success" class="success hidden"></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer">
+      © <span id="year">2025</span> <strong>AE GARAGE Cezary Pękalak</strong>. Projekt prototypu rezerwacji.
+    </div>
+  </div>
+  <script id="app-config" type="application/json">{"business": {"name": "AE GARAGE Cezary Pękalak", "address": "ul. Jamesa Gordona Bennetta 12, 02-159 Warszawa", "phone": "+48 507210633", "email": "aegarage.waw@gmail.com", "primary_color": "#e10600", "accent_color": "#111111"}, "hours": {"mon_fri": {"start": "09:00", "end": "18:00"}, "sat": null, "sun": null, "slot_interval_min": 15, "buffer_min": 10, "resources": 2}, "services": [{"id": "wymiana-opon-15-16", "name": "Wymiana opon 15–16\" (4 szt.)", "duration_min": 40, "price_pln": 240, "wheel_range": "15-16"}, {"id": "wymiana-opon-17-18", "name": "Wymiana opon 17–18\" (4 szt.)", "duration_min": 50, "price_pln": 260, "wheel_range": "17-18"}, {"id": "wymiana-opon-19-20", "name": "Wymiana opon 19–20\" (4 szt.)", "duration_min": 60, "price_pln": 280, "wheel_range": "19-20"}, {"id": "wymiana-kol-na-felgach", "name": "Wymiana kół (komplet na felgach)", "duration_min": 25, "price_pln": 200, "wheel_range": null}, {"id": "tpms", "name": "Czujniki TPMS (serwis/dopompowanie)", "duration_min": 15, "price_pln": 160, "wheel_range": null, "addon": true}, {"id": "przechowalnia-sezon", "name": "Przechowalnia opon – sezon", "duration_min": 10, "price_pln": 140, "wheel_range": null}], "categories": [{"name": "Wymiana opon / kół", "service_ids": ["wymiana-opon-15-16", "wymiana-opon-17-18", "wymiana-opon-19-20", "wymiana-kol-na-felgach", "tpms"]}, {"name": "Przechowalnia opon", "service_ids": ["przechowalnia-sezon"]}]}</script>
+<script src="app.js"></script>
+</body>
+</html>

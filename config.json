@@ -1,0 +1,84 @@
+{
+  "business": {
+    "name": "AE GARAGE Cezary Pękalak",
+    "address": "ul. Jamesa Gordona Bennetta 12, 02-159 Warszawa",
+    "phone": "+48 507210633",
+    "email": "aegarage.waw@gmail.com",
+    "primary_color": "#e10600",
+    "accent_color": "#111111"
+  },
+  "hours": {
+    "mon_fri": {
+      "start": "09:00",
+      "end": "18:00"
+    },
+    "sat": null,
+    "sun": null,
+    "slot_interval_min": 15,
+    "buffer_min": 10,
+    "resources": 2
+  },
+  "services": [
+    {
+      "id": "wymiana-opon-15-16",
+      "name": "Wymiana opon 15–16\" (4 szt.)",
+      "duration_min": 40,
+      "price_pln": 240,
+      "wheel_range": "15-16"
+    },
+    {
+      "id": "wymiana-opon-17-18",
+      "name": "Wymiana opon 17–18\" (4 szt.)",
+      "duration_min": 50,
+      "price_pln": 260,
+      "wheel_range": "17-18"
+    },
+    {
+      "id": "wymiana-opon-19-20",
+      "name": "Wymiana opon 19–20\" (4 szt.)",
+      "duration_min": 60,
+      "price_pln": 280,
+      "wheel_range": "19-20"
+    },
+    {
+      "id": "wymiana-kol-na-felgach",
+      "name": "Wymiana kół (komplet na felgach)",
+      "duration_min": 25,
+      "price_pln": 200,
+      "wheel_range": null
+    },
+    {
+      "id": "tpms",
+      "name": "Czujniki TPMS (serwis/dopompowanie)",
+      "duration_min": 15,
+      "price_pln": 160,
+      "wheel_range": null,
+      "addon": true
+    },
+    {
+      "id": "przechowalnia-sezon",
+      "name": "Przechowalnia opon – sezon",
+      "duration_min": 10,
+      "price_pln": 140,
+      "wheel_range": null
+    }
+  ],
+  "categories": [
+    {
+      "name": "Wymiana opon / kół",
+      "service_ids": [
+        "wymiana-opon-15-16",
+        "wymiana-opon-17-18",
+        "wymiana-opon-19-20",
+        "wymiana-kol-na-felgach",
+        "tpms"
+      ]
+    },
+    {
+      "name": "Przechowalnia opon",
+      "service_ids": [
+        "przechowalnia-sezon"
+      ]
+    }
+  ]
+}
